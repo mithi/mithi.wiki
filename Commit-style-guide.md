@@ -6,8 +6,9 @@
 
 # Recommended Commit Prefixes
 
+(New feature)
 ```
-📝⭐ New Blog Post!
+📝⭐ New Blog Post / Page!
 💕⭐⭐ Major feature
 💕⭐ Minor Feature
 🌷⭐ Stylistic change (css)
@@ -18,7 +19,10 @@
  - Change return type of existing functions
  - Change functionality of existing function
  - Remove existing properties of objects
+```
 
+(No functionality change)
+```
 🎨⭐⭐ (Major Refactor)
 🎨⭐ (Minor Refactor)
 - No functionality change
@@ -31,7 +35,11 @@
 - Reimplement the same thing, but function is now is more readable (not necessarily faster)
 - Remove duplication, be DRY
 
-🏇 (Optimize)(No functionality change)
+💅🏼 (style/formatting)
+- Improve formatting (run prettier, Add line spaces)
+- Adding comments for readability
+
+🏇 (Optimize)
 - Remove redundancy or unnecessary calculations
 - Apply modifications that improve speed of the app
 ```
@@ -51,7 +59,7 @@
 
 # Example Commit Message
 ```
-feat: Summarize changes in around 50 characters or less
+💕⭐⭐: Summarize changes in around 50 characters or less
 
 Only add a body if necessary. Explain the problem that this commit is solving. 
 Focus on why you are making this change as opposed to how (the code explains that).

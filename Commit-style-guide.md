@@ -25,8 +25,6 @@
 ```
 🎨⭐⭐ (Major Refactor)
 🎨⭐ (Minor Refactor)
-- No functionality change
-- Remove unused code
 - Rename private variables, private functions and methods
 - Move functions to own module
 - Rearrange relative positions of functions or blocks of code within the same file
@@ -34,6 +32,8 @@
 - Reduce cognitive complexity of blocks of codes
 - Reimplement the same thing, but function is now is more readable (not necessarily faster)
 - Remove duplication, be DRY
+
+🔥 Remove unused code
 
 💅🏼 (style/formatting)
 - Improve formatting (run prettier, Add line spaces)

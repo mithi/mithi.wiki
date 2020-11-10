@@ -1,5 +1,3 @@
-# Contributing
-
 Thank you for your interest in contributing to this project! All types of contributions are welcome, no matter how big or small. 
 
 I highly encourage that you read this guide before submitting a PR. It won't take you more than five minutes to read! 

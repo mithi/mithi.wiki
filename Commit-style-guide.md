@@ -37,7 +37,7 @@
 
 💅🏼 (style/formatting)
 - Improve formatting (run prettier, Add line spaces)
-- Adding comments for readability
+- Add comments for clarity
 
 🏇 (Optimize)
 - Remove redundancy or unnecessary calculations

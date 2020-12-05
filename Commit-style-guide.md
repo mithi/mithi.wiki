@@ -1,3 +1,5 @@
+This is just a guide. You don't have to follow it strictly. Use your best judgement!
+
 # Commit Message Guidelines
 - Should be no greater than 50 characters
 - Should begin with a capital letter

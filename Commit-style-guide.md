@@ -8,7 +8,7 @@
 
 (New feature)
 ```
-📝⭐ New Blog Post / Page!
+📝 New Blog Post / Page / content/ body of text!
 💕⭐⭐ Major feature
 💕⭐ Minor Feature
 🌷⭐ Stylistic change (css)
@@ -59,7 +59,7 @@
 
 # Example Commit Message
 ```
-💕⭐⭐: Summarize changes in around 50 characters or less
+💕 Summarize changes in around 50 characters or less
 
 Only add a body if necessary. Explain the problem that this commit is solving. 
 Focus on why you are making this change as opposed to how (the code explains that).

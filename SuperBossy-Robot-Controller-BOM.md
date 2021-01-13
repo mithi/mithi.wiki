@@ -15,8 +15,6 @@
 - 4x - [Momentary Tactile Switches w/ Cap](https://shopee.ph/25PCS-Tactile-Push-Button-Switch-Momentary-12*12*7.3MM-Micro-switch-button-25PCS-Tact-Cap(5-colors)-for-Arduino-Switch-i.307295456.6951769650)
 - [Colored Solid Wires](https://shopee.ph/22-AWG-24-AWG-(silver-coated)-SOLID-Wire-per-yard--i.298553576.6157132214)
 - [Currogated Carboard box](https://shopee.ph/ON-HAND-15cm*10cm*4cm-Box-Thick-Corrugated-Box-Packaging-i.103786718.3549633547)
-
-# Others
 - Soldering Iron, solder, multimeter
 - Male and Female Headers
 - Prototype board

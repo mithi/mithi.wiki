@@ -1,5 +1,7 @@
 This is just a guide. You don't have to follow it strictly. Use your best judgement!
 
+Another cool commit style guide: [streamich/git-z](https://github.com/streamich/git-cz)
+
 # Commit Message Guidelines
 - Should be no greater than 50 characters
 - Should begin with a capital letter

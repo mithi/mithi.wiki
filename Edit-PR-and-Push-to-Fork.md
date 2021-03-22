@@ -36,4 +36,10 @@ $  bare-minimum-3d git:(master) git checkout PR-023/master
 
 $ git switch -c feat/PR-023 
 Switched to a new branch 'feat/PR-023'
+
+<-------------------->
+ADD SOME COMMITS HERE
+<-------------------->
+
+$ git push PR-023 feat/PR-023 --force
 ```

@@ -41,5 +41,16 @@ Switched to a new branch 'feat/PR-023'
 ADD SOME COMMITS HERE
 <-------------------->
 
-$ git push PR-023 feat/PR-023 --force
+$ git push <remote> <local branch name>:<remote branch to push into>
+$ git push PR-023 feat/PR-023:master --force
+
+Enumerating objects: 14, done.
+Counting objects: 100% (14/14), done.
+Delta compression using up to 4 threads
+Compressing objects: 100% (11/11), done.
+Writing objects: 100% (11/11), 15.17 KiB | 2.17 MiB/s, done.
+Total 11 (delta 8), reused 0 (delta 0)
+remote: Resolving deltas: 100% (8/8), completed with 3 local objects.
+To https://github.com/fuddl/bare-minimum-3d.git
+   d547d41..43329b5  feat/PR-023 -> master
 ```

@@ -19,6 +19,9 @@ node --version
 # List all the available versions 
 nvm ls-remote
 
+# Set default
+nvm alias default v14.16.0
+
 
 ```
 # References

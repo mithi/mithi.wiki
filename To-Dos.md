@@ -1,8 +1,12 @@
+# Priority
+- Lexagle exam
+- Educative.io typescript for react and 100 interview questions
+- KCD React Performance
+
 # Typescript
   - UI.dev
 
 # Javascript
-    - Educative.io: 100 Javascript Interview Questions
 
 # React
   - KCD's Epic React Dev

@@ -1,6 +1,8 @@
 # Priority
 - Lexagle exam
-- Educative.io typescript for react and 100 interview questions
+- Educative.io 
+  - typescript for react
+  - 100 interview questions
 - KCD React Performance
 
 # Typescript

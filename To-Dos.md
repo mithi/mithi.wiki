@@ -1,14 +1,20 @@
-1. Typescript
-2. Javascript
+# Typescript
+
+# Javascript
     - Educative.io: 100 Javascript Interview Questions
-3. React
+
+# React
   - KCD's Epic React Dev
   - Project: Epic React Exercises
-4. React Libraries
+
+# React Libraries and ecosystem
   - React Query
   - Formik + Yup
   - Apollo Client
-5. CSS
+  - Cypress
+  - Storybook
+
+# CSS
   - JWC CSS course
   - Games: 
     - Flexbox Froggy
@@ -16,3 +22,4 @@
     - Grid Garden
     - CSS Diner
     - CSS Battle
+    - mastery flex zombies

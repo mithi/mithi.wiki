@@ -1,28 +1,26 @@
 # Priority
+- Tailor my sleep schedule to the expected sleep schedule
 - Lexagle exam
+- Accenture Interview
+- Email First Digital Finance that I would decline their offer
 - Educative.io 
   - typescript for react
-  - 100 interview questions
-- KCD React Performance
+  - 100 javascript interview questions
+  - web dev interview questions
+- KCD Epic React
+  - Performance
+  - Testing
+  - Build an Epic React App
 
-# Typescript
-  - UI.dev
-
-# Javascript
-
+# Typescript and Javascript
 # React
-  - KCD's Epic React Dev
-  - Project: Epic React Exercises
-
 # React Libraries and ecosystem
   - React Query
   - Formik + Yup
   - Apollo Client
   - Cypress
   - Storybook
-
 # CSS
-  - JWC CSS course
   - Games: 
     - Flexbox Froggy
     - Flexbox defense

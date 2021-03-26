@@ -1,6 +1,6 @@
 # Priority
 - Tailor my sleep schedule to the expected sleep schedule
-- Lexagle exam
+- [x] Lexagle exam
 - Accenture Interview
 - Email First Digital Finance that I would decline their offer
 - Educative.io 

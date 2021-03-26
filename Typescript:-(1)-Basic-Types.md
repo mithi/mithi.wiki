@@ -71,6 +71,17 @@ const fourteen = addTen(4)
 - used to represent a type of value that will never occur
 - we can use it to flag areas of code that shouldn't be reached explicitly
 
+```ts
+function outputMessage(message: string) {
+  if(typeof message === "string") {
+    console.log(message)
+  } else {
+    let invalid = message // invalid is of type message
+    console.error(invalid)
+  }
+}
+```
+
 ## `Unknown`
 - Similar to `any` but this one is typesafe
 ```ts

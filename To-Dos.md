@@ -22,6 +22,7 @@
   - Cypress
   - Storybook
 # CSS
+  - JWC: CSS for JS Devs course
   - Games: 
     - Flexbox Froggy
     - Flexbox defense

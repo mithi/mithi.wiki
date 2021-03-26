@@ -90,3 +90,28 @@ function add(a: unknown, b: unknown) {
   return 0
 }
 ```
+
+### Type safe data fetching
+```ts
+async function getData(path: string): Promise<unknown> {
+  const response = await fetch(path)
+  return await response.json()
+}
+
+type Person = { id: string; name: string }
+
+// the return type: person is Person
+// is a type predicate
+// a special return type that typescript compiler
+// uses to know what type a particular value is
+function isPerson(person: any): person is Person {
+  return "id" in person && "name" in person
+}
+async function getPerson(): Promise<Person | null> {
+  const person = await getData("/person/1")
+  if(person && isPerson(person)) {
+    return person
+  }
+  return null
+}
+```

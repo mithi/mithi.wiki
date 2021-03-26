@@ -15,6 +15,7 @@
 # Typescript and Javascript
 # React
 # React Libraries and ecosystem
+  - React table
   - React Query
   - Formik + Yup
   - Apollo Client

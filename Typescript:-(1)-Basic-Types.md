@@ -115,3 +115,15 @@ async function getPerson(): Promise<Person | null> {
   return null
 }
 ```
+
+## Type assertions
+`getAge() as number` and `<number>getAge()` are the same
+```ts
+
+// not working as you might have expected
+// but this is how typescript works as of writing
+const getAge =  ()  :  any  =>  {  return  "6"  }
+const age:  number  = getAge()  as  number  +  2
+console.log(age) // returns "62"
+
+```

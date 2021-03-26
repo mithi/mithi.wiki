@@ -107,6 +107,7 @@ type Person = { id: string; name: string }
 function isPerson(person: any): person is Person {
   return "id" in person && "name" in person
 }
+
 async function getPerson(): Promise<Person | null> {
   const person = await getData("/person/1")
   if(person && isPerson(person)) {

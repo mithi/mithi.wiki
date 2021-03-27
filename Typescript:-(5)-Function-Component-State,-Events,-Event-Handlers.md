@@ -101,3 +101,48 @@ You can also declare
 ```ts
 const [state, dispatch] = useReducer<Reducer<State, Actions>>(initialState, reducer)
 ```
+
+# Events and Event Handlers
+
+```ts
+type Event = ChangeEvent<HTMLInputElement>
+const Input = () => {
+  const [value, setValue] = useState("")
+  const handleChange = (e: Event) => setValue(e.currentTarget.value)
+
+return <input 
+    type="text"
+    value={value}
+    onChange={handleChange}
+  />
+}
+```
+
+```ts
+type Event = ChangeEvent<HTMLInputElement>
+type Props = {
+  onSearch?: (criteria: string) => void
+}
+
+const Searchbox = ({ onSearch }: Props) => {
+  const [criteria, setCriteria] = useState("")
+  const handleChange = (e: Event) => {
+    setCriteria(e.currentTarget.value)
+    if(onSearch) {
+      onSearch(e.currentTarget.value)
+    }
+  }
+  
+  return <input 
+    type="text"
+    value={criteria}
+    onChange={handleChange}
+  />
+}
+```
+
+Other examples of events
+```ts
+type Event = React.KeyboardEvent<HTMLInputElement>
+type AnotherEvent = React.FormEvent<HTMLFormElement>
+```

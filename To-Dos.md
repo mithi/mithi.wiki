@@ -21,6 +21,8 @@
   - Apollo Client
   - Cypress
   - Storybook
+  - React testing library 
+  - ChakraUI
 # CSS
   - JWC: CSS for JS Devs course
   - Games: 

@@ -258,15 +258,14 @@ different types can be assigned to one another if the types are compatible
 -  object `a` can be assigned to object `b` of `a` has at least the same members as `b`, (`a` can have properties than `b` don't have `a` can still be assigned to `b`)
 - function `a` can be assigned to `b` if each parameter in `a` has a corresponding parameter in `b` with a compatible type 
 ```ts
-let add = (a: number, b: number, c?: number): number => a + b + (c|| 0)
-let sum = (x: number, y: number): number => x + y
-sum = add
-// no error
-```
-```ts
-let add = (a: number, b: number, c: number): number => a + b + c
-let sum = (x: number, y: number): number => x + y
-add = sum // no error 
+let multiply = (a: number, b: number, c: number): number => a * b * c
+let subtract = (x: number, y: number ) => x - y
+
+// subtract = multiply  
+// Type '(a: number, b: number, c: number) => number' 
+// is not assignable to type '(x: number, y: number) => number'.
+
+multiply = subtract // no error (`subtract` has less parameters than `multiply`)
 ```
 IMPORTANT! Because a function with two parameters fits into a function with three parameters. 
 If function parameters are a subset of the parameters of another function, it can be assigned to it WHY??

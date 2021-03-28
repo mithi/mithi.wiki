@@ -1,5 +1,6 @@
-# Publishing React components on npm which are written in typescript
+# Publishing
 - https://blog.logrocket.com/the-complete-guide-to-publishing-a-react-package-to-npm/
+- Add storybook to existing projects
 
 # Tables the right way
 - https://developer.mozilla.org/en-US/docs/Learn/HTML/Tables/Basics

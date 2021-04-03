@@ -3,9 +3,7 @@ Typescript React Examples
 
 # Priority
 - Tailor my sleep schedule to the expected sleep schedule
-- [x] Lexagle exam
 - Accenture Interview
-- Email First Digital Finance that I would decline their offer
 - Educative.io 
   - typescript for react
   - 100 javascript interview questions
@@ -26,12 +24,3 @@ Typescript React Examples
   - Storybook
   - React testing library 
   - ChakraUI
-# CSS
-  - JWC: CSS for JS Devs course
-  - Games: 
-    - Flexbox Froggy
-    - Flexbox defense
-    - Grid Garden
-    - CSS Diner
-    - CSS Battle
-    - mastery flex zombies

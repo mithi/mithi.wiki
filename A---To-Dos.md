@@ -19,8 +19,6 @@ Typescript React Examples
   - React table
   - React Query
   - Formik + Yup
-  - Apollo Client
   - Cypress
   - Storybook
   - React testing library 
-  - ChakraUI

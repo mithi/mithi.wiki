@@ -5,6 +5,7 @@
 4. Git Graph
 5. trailing spaces - Highlight trailing spaces and delete them in a flash!
 6. prettier
+7. Color Highlight
 
 
 # Javascript ecosystem
@@ -12,6 +13,7 @@
 2. ESlint
 3. graphql code snippets - GraphQL syntax highlighting, linting, auto-complete, and more!
 4. Import Cost
+5. vscode styled components
 
 # Others
 1. markdown lint

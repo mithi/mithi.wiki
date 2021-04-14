@@ -1,4 +1,17 @@
+Create github account 
+create new ssh keys
+```
+$ ssh-keygen -t ed25519 -C "your_email@example.com"
+```
 
+Then add the newly generated file
+```
+ ssh-add -K ~/.ssh/id_ed25519
+```
+
+https://docs.github.com/en/github/authenticating-to-github/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+
+Then
 1. Install the following
 - Docker version 20.10.5, build 55c4c88
 
@@ -23,6 +36,15 @@ AWS Access Key ID [None]: YOUR_ACCESS_KEY_ID
 AWS Secret Access Key [None]: YOUR_SECRET_ACCESS_KEY
 Default region name [None]: ap-southeast-2
 Default output format [None]:
+```
+
+You can check if its properly configured
+
+```
+view ~/.aws/config
+# Should contain region = ap-southeast-2z
+view ~/.aws/credentials
+# Should contain aws_access_key_id and aws_secret_access_key
 ```
 
 4. I had to do the following:

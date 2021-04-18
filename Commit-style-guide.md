@@ -1,6 +1,7 @@
 This is just a guide. You don't have to follow it strictly. Use your best judgement!
 
 Another cool commit style guide: [streamich/git-z](https://github.com/streamich/git-cz)
+Or you can also use the guidlines at [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)
 
 # Commit Message Guidelines
 - Should be no greater than 50 characters

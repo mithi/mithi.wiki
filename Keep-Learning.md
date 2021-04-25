@@ -30,7 +30,6 @@
 7. Formik
 8. Styled Components
 9. [Semantic Release](https://github.com/semantic-release/semantic-release)
-10. Typescript
 
 # Projects
 1. Bare Minimum Calendar 

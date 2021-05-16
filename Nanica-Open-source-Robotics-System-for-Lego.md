@@ -1,4 +1,14 @@
-# Pending
+# Game Plan
+1. Collaborate with a CAD designer (fusion360, onshape) 
+  - Servo motor horn to lego adapter 
+  - Controller and brick cases etc
+2. Buy Creality 3d Printer, and 3d print for iterations
+3. Buy electronic components and piece them together to get it to work (prototype)
+4. Collaborate with a PCB designer to fit all the components together in pcb board
+5. Create the software and demo projects
+6. Publish the website and share to the world
+
+# Electronic components
 - [ ] [Raspberry Pi Zero W Budget Pack](https://www.adafruit.com/product/3410) ($34.50)
     - Zero W
     - USB OTG Cable
@@ -7,9 +17,6 @@
 - [ ] [Adafruit PiTFT 2.4" HAT Mini Kit - 320x240 TFT Touchscreen](https://www.adafruit.com/product/2455) ($34.95)
 - [ ] [Adafruit Feather 32u4 Basic Proto](https://www.adafruit.com/product/2771) ($19.95)
 - [ ] [Professional Silicon Tip Solder Sucker (desoldering pump)](https://www.adafruit.com/product/1597) ($17.50)
-
-# Acquired
-
 - [x] 2x - [Thumb stick Joystick breakout board](https://shopee.ph/%E2%98%80Normal-delivery%E2%98%802X-Breakout-Module-Shield-PS2-Joystick-Game-Controller-For-Arduino-i.129172635.2235706180)
 - [x] 2x - [Rotary Encoder With Cap](https://shopee.ph/5PCS-KY-040-360-Degrees-Rotary-Encoder-Module-For-Arduino-Development-Board-Brick-Switch-With-Pins-With-Half-Shaft-Hole-Caps-i.240783675.4338774722)
 - [x] 4x - [Momentary Tactile Switches w/ Cap](https://shopee.ph/25PCS-Tactile-Push-Button-Switch-Momentary-12*12*7.3MM-Micro-switch-button-25PCS-Tact-Cap(5-colors)-for-Arduino-Switch-i.307295456.6951769650)

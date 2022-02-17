@@ -1,3 +1,7 @@
+
+<img width="650" alt="Screen Shot 2022-02-17 at 10 19 59 AM" src="https://user-images.githubusercontent.com/1670421/154392353-39d15fec-14d0-42dd-bd12-0a20887870f2.png">
+
+
 1. Add remote to forked repository
 ```
 $ git remote add PR-023 https://github.com/fuddl/bare-minimum-3d.git 

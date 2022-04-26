@@ -14,10 +14,7 @@
 12. Reddit: [How to prepare for the frontend Interview](https://www.reddit.com/r/Frontend/comments/jtj9e5/how_to_prepare_for_a_front_end_interview/)
 
 # Baby Steps 
-1. Epic-react.dev
-2. JWC CSS for JS Dev
 3. solidbook.io
-4. React Query examples
 5. Cypress tutorial
 7. Storybook with styled components and typescript tutorial for a component library
 

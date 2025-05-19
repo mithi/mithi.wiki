@@ -64,7 +64,7 @@ However, the recommendation in the docs is to use two states and keeps them in s
 </script>
 ```
 
-Could the docs clarify if it is ok to use `$derived` in above scenario and in which scenarios should manually syncing `$state()` be preferred? Maybe highlighting the trade-offs (e.g. reactivity, clarity, potential pitfalls) would really help newcomers like me build accurate mental models around Svelte’s reactivity patterns.
+Could the docs clarify if it is ok to use `$derived` in above scenario and in which scenarios should manually syncing `$state` be preferred? Maybe highlighting the trade-offs (e.g. reactivity, clarity, potential pitfalls) would really help newcomers like me build accurate mental models around Svelte’s reactivity patterns.
 
 Thanks for all all the amazing work the team has put in — the new reactivity model is genuinely a joy to use!
 
